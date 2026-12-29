@@ -2,8 +2,8 @@
   "meta": {
     "source": "MyHeritage GEDCOM export",
     "surnameFamily": "Martini",
-    "individualCount": 241,
-    "familyCount": 74
+    "individualCount": 246,
+    "familyCount": 76
   },
   "individuals": {
     "I500001": {
@@ -423,7 +423,7 @@
       "deathDate": null,
       "deathPlace": null,
       "deathCause": null,
-      "childOfFamily": null,
+      "childOfFamily": "F500091",
       "spouseInFamilies": [
         "F500011"
       ]
@@ -3662,6 +3662,84 @@
       "deathCause": null,
       "childOfFamily": "F500090",
       "spouseInFamilies": []
+    },
+    "I500276": {
+      "id": "I500276",
+      "givenName": "Giovanni",
+      "surname": "Maglio",
+      "marriedName": null,
+      "sex": "M",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": null,
+      "spouseInFamilies": [
+        "F500091"
+      ]
+    },
+    "I500277": {
+      "id": "I500277",
+      "givenName": "Lia",
+      "surname": "Piccinotti",
+      "marriedName": null,
+      "sex": "F",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": null,
+      "spouseInFamilies": [
+        "F500091"
+      ]
+    },
+    "I500278": {
+      "id": "I500278",
+      "givenName": "Andrea",
+      "surname": "Maglio",
+      "marriedName": null,
+      "sex": "M",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": "F500091",
+      "spouseInFamilies": [
+        "F500092"
+      ]
+    },
+    "I500279": {
+      "id": "I500279",
+      "givenName": "Fiorella",
+      "surname": "Tucci",
+      "marriedName": null,
+      "sex": "F",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": null,
+      "spouseInFamilies": [
+        "F500092"
+      ]
+    },
+    "I500280": {
+      "id": "I500280",
+      "givenName": "Francesco",
+      "surname": "Maglio",
+      "marriedName": null,
+      "sex": "M",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": "F500092",
+      "spouseInFamilies": []
     }
   },
   "families": {
@@ -4572,6 +4650,29 @@
       "divorced": false,
       "childrenIds": [
         "I500275"
+      ]
+    },
+    "F500091": {
+      "id": "F500091",
+      "husbandId": "I500276",
+      "wifeId": "I500277",
+      "marriageDate": null,
+      "marriagePlace": null,
+      "divorced": false,
+      "childrenIds": [
+        "I500029",
+        "I500278"
+      ]
+    },
+    "F500092": {
+      "id": "F500092",
+      "husbandId": "I500278",
+      "wifeId": "I500279",
+      "marriageDate": null,
+      "marriagePlace": null,
+      "divorced": false,
+      "childrenIds": [
+        "I500280"
       ]
     }
   }
