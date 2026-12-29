@@ -2,8 +2,8 @@
   "meta": {
     "source": "MyHeritage GEDCOM export",
     "surnameFamily": "Martini",
-    "individualCount": 236,
-    "familyCount": 72
+    "individualCount": 241,
+    "familyCount": 74
   },
   "individuals": {
     "I500001": {
@@ -300,7 +300,9 @@
       "deathPlace": null,
       "deathCause": null,
       "childOfFamily": "F500007",
-      "spouseInFamilies": []
+      "spouseInFamilies": [
+        "F500089"
+      ]
     },
     "I500020": {
       "id": "I500020",
@@ -330,7 +332,9 @@
       "deathPlace": null,
       "deathCause": null,
       "childOfFamily": "F500007",
-      "spouseInFamilies": []
+      "spouseInFamilies": [
+        "F500090"
+      ]
     },
     "I500022": {
       "id": "I500022",
@@ -3584,6 +3588,80 @@
       "spouseInFamilies": [
         "F500088"
       ]
+    },
+    "I500271": {
+      "id": "I500271",
+      "givenName": "James Edward",
+      "surname": "Capuchini",
+      "marriedName": null,
+      "sex": "M",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": "F500075",
+      "spouseInFamilies": []
+    },
+    "I500272": {
+      "id": "I500272",
+      "givenName": "Lorenzo",
+      "surname": "Malatesti",
+      "marriedName": null,
+      "sex": "M",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": null,
+      "spouseInFamilies": [
+        "F500089"
+      ]
+    },
+    "I500273": {
+      "id": "I500273",
+      "givenName": "Paride",
+      "surname": "Malatesti",
+      "marriedName": null,
+      "sex": "M",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": "F500089",
+      "spouseInFamilies": []
+    },
+    "I500274": {
+      "id": "I500274",
+      "givenName": "Francesco",
+      "surname": "Toninelli",
+      "marriedName": null,
+      "sex": "M",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": null,
+      "spouseInFamilies": [
+        "F500090"
+      ]
+    },
+    "I500275": {
+      "id": "I500275",
+      "givenName": "Adele",
+      "surname": "Toninelli",
+      "marriedName": null,
+      "sex": "F",
+      "birthDate": null,
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": "F500090",
+      "spouseInFamilies": []
     }
   },
   "families": {
@@ -4334,7 +4412,9 @@
       "marriageDate": null,
       "marriagePlace": null,
       "divorced": false,
-      "childrenIds": []
+      "childrenIds": [
+        "I500271"
+      ]
     },
     "F500076": {
       "id": "F500076",
@@ -4470,6 +4550,28 @@
       "divorced": false,
       "childrenIds": [
         "I500020"
+      ]
+    },
+    "F500089": {
+      "id": "F500089",
+      "husbandId": "I500272",
+      "wifeId": "I500019",
+      "marriageDate": null,
+      "marriagePlace": null,
+      "divorced": false,
+      "childrenIds": [
+        "I500273"
+      ]
+    },
+    "F500090": {
+      "id": "F500090",
+      "husbandId": "I500274",
+      "wifeId": "I500021",
+      "marriageDate": null,
+      "marriagePlace": null,
+      "divorced": false,
+      "childrenIds": [
+        "I500275"
       ]
     }
   }
