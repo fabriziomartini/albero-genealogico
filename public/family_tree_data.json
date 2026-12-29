@@ -2,7 +2,7 @@
   "meta": {
     "source": "MyHeritage GEDCOM export",
     "surnameFamily": "Martini",
-    "individualCount": 246,
+    "individualCount": 247,
     "familyCount": 76
   },
   "individuals": {
@@ -3740,6 +3740,20 @@
       "deathCause": null,
       "childOfFamily": "F500092",
       "spouseInFamilies": []
+    },
+    "I500281": {
+      "id": "I500281",
+      "givenName": "Edoardo",
+      "surname": "Sordini",
+      "marriedName": null,
+      "sex": "M",
+      "birthDate": "2025",
+      "birthPlace": null,
+      "deathDate": null,
+      "deathPlace": null,
+      "deathCause": null,
+      "childOfFamily": "F500069",
+      "spouseInFamilies": []
     }
   },
   "families": {
@@ -4418,7 +4432,8 @@
       "marriagePlace": null,
       "divorced": false,
       "childrenIds": [
-        "I500212"
+        "I500212",
+        "I500281"
       ]
     },
     "F500070": {
